@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "MyApiBotProject.Controllers.WeatherController",
+    "Method": "SendWeather",
+    "RelativePath": "api/Weather/send-forecast",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "weather",
+        "Type": "TelegramBot.DTOs.WeatherDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
